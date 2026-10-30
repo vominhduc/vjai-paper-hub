@@ -147,7 +147,21 @@
     "nomination_end": "2026-11-26",
     "exploration_start": "2026-11-29",
     "session_date": "2026-12-13",
-    "nominations": [],
+    "nominations": [
+      {
+        "id": "p1-ltmem-volatilit",
+        "title": "LT-Mem: Volatility-Aware Spatio-Temporal Memory for Lifelong Scene Understanding",
+        "proposer": "Mau Nguyen",
+        "arxiv": "https://arxiv.org/abs/2608.19059",
+        "tags": [
+          "Robotics",
+          "Computer Vision"
+        ],
+        "is_selected": false,
+        "votes": 0,
+        "issue_number": 36
+      }
+    ],
     "session": {
       "date": "2026-12-13",
       "location": "TBD",
