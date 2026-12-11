@@ -169,5 +169,23 @@
       "presenter_role": "VJAI Community",
       "agenda": []
     }
+  },
+  {
+    "id": "2026-dec",
+    "month": "December",
+    "year": 2026,
+    "theme": "all AI conference in 2026",
+    "status": "active",
+    "nomination_end": "2026-12-24",
+    "exploration_start": "2026-12-27",
+    "session_date": "",
+    "nominations": [],
+    "session": {
+      "date": "",
+      "location": "TBD",
+      "presenter": "TBD",
+      "presenter_role": "VJAI Community",
+      "agenda": []
+    }
   }
 ]
