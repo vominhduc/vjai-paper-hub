@@ -179,7 +179,20 @@
     "nomination_end": "2026-12-24",
     "exploration_start": "2026-12-27",
     "session_date": "",
-    "nominations": [],
+    "nominations": [
+      {
+        "id": "p1-maximum-likelih",
+        "title": "Maximum Likelihood Reinforcement Learning",
+        "proposer": "Nguyen Tran Minh Tuan",
+        "arxiv": "https://arxiv.org/abs/2602.02710",
+        "tags": [
+          "RL"
+        ],
+        "is_selected": false,
+        "votes": 0,
+        "issue_number": 40
+      }
+    ],
     "session": {
       "date": "",
       "location": "TBD",
